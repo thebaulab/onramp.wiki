@@ -11,7 +11,16 @@ To access these machines from outside Khoury, you will need to first ssh through
 You can use the following in your `.ssh/config` (e.g., on your laptop) to set it up
 
 ```
-Host karasuno karakuri hawaii tokyo umibozu kyoto karakuri saitama bippu osaka hamada
+Host karasuno karakuri hawaii tokyo umibozu kyoto karakuri saitama bippu osaka hamada kumamoto fukuyama sendai andromeda hokkaido
+    ProxyJump login.khoury.northeastern.edu
+    User [your username at baulab]
+
+Host nagoya
+    ProxyJump login.khoury.northeastern.edu
+    HostName nagoya.research.khoury.northeastern.edu
+    User [your username at baulab]
+
+Host hakone
     ProxyJump login.khoury.northeastern.edu
     User [your username at baulab]
 
@@ -21,23 +30,30 @@ Host login.khoury.northeastern.edu
 
 Note that each workstation is primarily used by one of the students, who may ask you to keep it clear in case they are actively using it. However if the machines are idle, feel free to use them.
 
+ * nagoya.research.khoury.northeastern.edu (8 X A100s) - Shared
+ * hakone.research.khoury.northeastern.edu (8 X A100s) - Shared    
  * karasuno - Koyena
  * hawaii - Nikhil
  * tokyo - Eric
  * umibozu - Arnab
- * kyoto - Masters students
- * karakuri - (dual gpu) used to serve the Memit demo
- * saitama - (dual gpu)
- * nagoya.research.khoury.northeastern.edu - used for LLMs and to prototype the engine service
+ * kyoto - Masters students / Shared
+ * karakuri (dual gpu) - Shared
+ * saitama (dual gpu) - Shared
  * hokkaido - Aaron
  * ei - David A
- * andromeda - Sam
+ * andromeda - Alex
  * kobe - Rohit
  * macondo - Sheridan
  * naoshima - demo machine for Hendrik Strobelt
- * bippu - Imke's visiting machine
+ * bippu - Imke's visiting machine (hosting PatchExplorer)
  * osaka - visitor machine
  * hamada - visitor machine
+ * kumamoto - Adam
+ * osaka - Michael
+ * fukuyama - ndif team
+ * hamada - ndif team
+ * sendai - shared
+
 
 This cluster also contains a webserver (internally called `bauserver`) that serves `https://baulab.us/`.  In a pinch (e.g., in case of problems with the khoury login), you can log into the cluster directly over https using `https://shell.baulab.us/`.
 
