@@ -11,7 +11,7 @@ To access these machines from outside Khoury, you will need to first ssh through
 You can use the following in your `.ssh/config` (e.g., on your laptop) to set it up
 
 ```
-Host karasuno karakuri hawaii tokyo umibozu kyoto karakuri saitama bippu osaka hamada kumamoto fukuyama sendai andromeda hokkaido
+Host karasuno karakuri hawaii tokyo umibozu kyoto karakuri saitama bippu osaka hamada kumamoto fukuyama sendai andromeda hokkaido cancun kameoka
     ProxyJump login.khoury.northeastern.edu
     User [your username at baulab]
 
@@ -53,6 +53,8 @@ Note that each workstation is primarily used by one of the students, who may ask
  * fukuyama - ndif team
  * hamada - ndif team
  * sendai - shared
+ * cancun - Can
+ * kameoka - shared
 
 
 This cluster also contains a webserver (internally called `bauserver`) that serves `https://baulab.us/`.  In a pinch (e.g., in case of problems with the khoury login), you can log into the cluster directly over https using `https://shell.baulab.us/`.
