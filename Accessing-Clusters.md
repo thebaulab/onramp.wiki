@@ -46,8 +46,6 @@ Note that each workstation is primarily used by one of the students, who may ask
  * macondo - Sheridan
  * naoshima - demo machine for Hendrik Strobelt
  * bippu - Imke's visiting machine (hosting PatchExplorer)
- * osaka - visitor machine
- * hamada - visitor machine
  * kumamoto - Adam
  * osaka - Michael
  * fukuyama - ndif team
