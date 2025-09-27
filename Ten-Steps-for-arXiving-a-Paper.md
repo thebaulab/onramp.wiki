@@ -12,7 +12,7 @@ Here are the steps to follow at that moment.
 
 Before you arXiv a paper:
 1. Check the **authors**. Verify the order of the authors, and verify explicitly with all the authors that they are OK going "on the record" with the arXiv'ed paper as it is. Make sure everybody's name is spelled correctly and that contact information is accurate.
-2. Add **acknowledgements** to the paper. Be sure to acknowledge and thank funding sources. Think about non-authors who have contributed ideas or efforts or resources and thank them.
+2. Add **acknowledgements** to the paper. Be sure to acknowledge and thank funding sources (ask your advisor about these). Think about non-authors who have contributed ideas or efforts or resources and thank them.
 3. Prepare a **source code release** that allows the methods in the paper to be reproduced by a researcher who might want to build on top of it. The code should be clean and made available on github.
 4. Prepare a **website** that explains visually, and in web-friendly non-formal language, what readers can learn from the paper. You can copy our website template; it should include links to all the other resources, visual explanations of methods and results, and citations and bibliographic information. It should include analytics scripts to allow traffic to be measured.  See [the wiki page on domain.baulab.info websites](Websites-at-domain.baulab.info) for details.
 5. Prepare a **data release** where any data (or trained model weights etc.) needed to reproduce your paper are cleanly formatted and made available e.g., as a zip to download.  This can be posted on a directory of the website.
