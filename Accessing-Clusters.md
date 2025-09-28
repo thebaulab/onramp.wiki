@@ -99,9 +99,9 @@ The machines on `baukit.org` are ordinary Linux multiuser servers, which means t
 
 If you need some library on the machine, ask David to install it or ask for `sudo` membership.
 
-## Discovery HPC cluster
+## Northeastern HPC cluster
 
-As a student at Northeastern you can have free access to the [Northeastern Discovery cluster](https://rc-docs.northeastern.edu/en/latest/).  You just fill out the [form here](https://rc-docs.northeastern.edu/en/latest/first_steps/get_access.html).  There's a group for some specific permissions called "baulab" that you can ask to be in.
+As a student at Northeastern you can have free access to the [Northeastern Explorer cluster](https://rc.northeastern.edu/2025/04/30/all-about-explorer-and-the-new-h200-gpus/). You just fill out the [form here](https://bit.ly/NURC-AccessRequest).  There's a group for some specific permissions called "baulab" that you can ask to be in.
 
 Once your account is approved you should be able to `ssh [username]@login.discovery.neu.edu`.  I shorten this to `ssh discovery` by adding the following to my `.ssh/config`:
 
