@@ -101,43 +101,56 @@ If you need some library on the machine, ask David to install it or ask for `sud
 
 ## Northeastern HPC cluster
 
-As a student at Northeastern you can have free access to the [Northeastern Explorer cluster](https://rc.northeastern.edu/2025/04/30/all-about-explorer-and-the-new-h200-gpus/). You just fill out the [form here](https://bit.ly/NURC-AccessRequest).  There's a group for some specific permissions called "baulab" that you can ask to be in.
+As a student at Northeastern you can have free access to the [Northeastern Explorer cluster](https://rc.northeastern.edu/2025/04/30/all-about-explorer-and-the-new-h200-gpus/). You just fill out the [form here](https://bit.ly/NURC-AccessRequest). There's a group for some specific permissions called "baulab" that you can ask to be in.
 
-Once your account is approved you should be able to `ssh [username]@login.discovery.neu.edu`.  I shorten this to `ssh discovery` by adding the following to my `.ssh/config`:
+Once your account is approved you should be able to `ssh <username>@login.explorer.northeastern.edu`.  You can shorten this to `ssh explorer` by adding the following to `.ssh/config`:
 
 ```
-Host discovery
+Host explorer
     User [username]
-    HostName login.discovery.neu.edu
+    HostName login.explorer.neu.edu
 ```
 
-Discovery is run as a supercomputer (HPC = high performance computing) cluster, which means that you need to use SLURM to queue up batch jobs, or to reserve machines to run interactively.
+Explorer is run as a supercomputer (HPC = high performance computing) cluster, which means that you need to use SLURM to queue up batch jobs, or to reserve machines to run interactively.
 
-Read about [how to use SLURM on Discovery here](https://rc-docs.northeastern.edu/en/latest/using-discovery/usingslurm.html).
+Read about [how to queue jobs on Explorer here](https://rc-docs.northeastern.edu/en/explorer-main/runningjobs/index.html).
 
 A typical sbatch file looks like this.  Except at the end, instead of just running `nvidia-smi` you would select some modules, activate a conda environment, and then run your python program.
 
 ```
 #!/bin/bash
-#SBATCH --job-name=gpu_a100_check     # Job name
+#SBATCH --partition=gpu
+#SBATCH --nodes=1
+#SBATCH --time=01:00:00
+#SBATCH --job-name=gpu_run
+#SBATCH --mem=4GB
+#SBATCH --ntasks=1
+#SBATCH --output=myjob.%j.out
+#SBATCH --error=myjob.%j.err
+
+## <your code>
+
+#!/bin/bash
+#SBATCH --job-name=my_h200_run        # Job name
 #SBATCH --mail-type=END,FAIL          # Mail events (NONE, BEGIN, END, FAIL, ALL)
 #SBATCH --mail-user=[username]@northeastern.edu
 #SBATCH --partition=gpu               # Use the public GPU partition
 #SBATCH --nodes=1                     # Run on a single CPU
 #SBATCH --ntasks=1                    # Run on a single CPU
-#SBATCH --gres=gpu:a100:1             # Run on a single a100
-#SBATCH --mem=1gb                     # Job memory request
+#SBATCH --gres=gpu:h200:1             # Run on a single H200 GPU
+#SBATCH --mem=4GB                     # Job memory request
 #SBATCH --time=00:05:00               # Time limit hrs:min:sec
-#SBATCH --output=gpu_a100_check.log   # Standard output and error log
+#SBATCH --output=myjob.%j.out         # stdout log
+#SBATCH --error=myjob.%j.err          # stderr log
 
-# The question: A100's come in two different memory sizes.  Which size do we have?
+# How to check the allocated host, date, and GPU specs
 
 hostname
 date
 nvidia-smi
 ```
 
-To queue up the job, you would save this file as something like `gpu_a100_check.sbatch` and then run `sbatch gpu_a100_check.sbatch`.
+To queue up the job, you would save this file as something like `my_h200_run.sbatch` and then run `sbatch my_h200_run.sbatch`.
 
 Then you can check on your queued jobs with `squeue`.
 
@@ -148,4 +161,3 @@ srun --partition=gpu --nodes=1 --ntasks=1 --gres=gpu:k40m:1 --mem=10G --pty /bin
 ```
 
 If you run this command, you will get a shell session inside a k40m GPU machine, and you can just use it interactively just like any other ssh session.
-
