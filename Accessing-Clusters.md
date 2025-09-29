@@ -101,7 +101,9 @@ If you need some library on the machine, ask David to install it or ask for `sud
 
 ## Northeastern HPC cluster
 
-As a student at Northeastern you can have free access to the [Northeastern Explorer cluster](https://rc.northeastern.edu/2025/04/30/all-about-explorer-and-the-new-h200-gpus/). You just fill out the [form here](https://bit.ly/NURC-AccessRequest). There's a group for some specific permissions called "baulab" that you can ask to be in.
+As a student at Northeastern you can have free access to the [Northeastern Explorer cluster](https://rc.northeastern.edu/2025/04/30/all-about-explorer-and-the-new-h200-gpus/). You just fill out the [form here](https://bit.ly/NURC-AccessRequest). Explorer is the [successor to Discovery](https://rc-docs.northeastern.edu/en/explorer-main/best-practices/transition.html).
+
+There's a group for some specific permissions called "baulab" that you can ask to be in.
 
 Once your account is approved you should be able to `ssh <username>@login.explorer.northeastern.edu`.  You can shorten this to `ssh explorer` by adding the following to `.ssh/config`:
 
