@@ -119,18 +119,6 @@ A typical sbatch file looks like this.  Except at the end, instead of just runni
 
 ```
 #!/bin/bash
-#SBATCH --partition=gpu
-#SBATCH --nodes=1
-#SBATCH --time=01:00:00
-#SBATCH --job-name=gpu_run
-#SBATCH --mem=4GB
-#SBATCH --ntasks=1
-#SBATCH --output=myjob.%j.out
-#SBATCH --error=myjob.%j.err
-
-## <your code>
-
-#!/bin/bash
 #SBATCH --job-name=my_h200_run        # Job name
 #SBATCH --mail-type=END,FAIL          # Mail events (NONE, BEGIN, END, FAIL, ALL)
 #SBATCH --mail-user=[username]@northeastern.edu
@@ -148,6 +136,8 @@ A typical sbatch file looks like this.  Except at the end, instead of just runni
 hostname
 date
 nvidia-smi
+
+## <your code>
 ```
 
 To queue up the job, you would save this file as something like `my_h200_run.sbatch` and then run `sbatch my_h200_run.sbatch`.
