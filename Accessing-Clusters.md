@@ -11,7 +11,7 @@ To access these machines from outside Khoury, you will need to first ssh through
 You can use the following in your `.ssh/config` (e.g., on your laptop) to set it up
 
 ```
-Host karasuno karakuri hawaii tokyo umibozu kyoto karakuri saitama bippu osaka hamada kumamoto fukuyama sendai andromeda hokkaido cancun kameoka
+Host karasuno karakuri hawaii tokyo umibozu kyoto karakuri saitama bippu osaka hamada kumamoto fukuyama sendai andromeda hokkaido cancun kameoka kawasaki
     ProxyJump login.khoury.northeastern.edu
     User [your username at baulab]
 
@@ -56,6 +56,28 @@ Note that each workstation is primarily used by one of the students, who may ask
  * bippu - Imke's visiting machine (hosting PatchExplorer)
 
 This cluster also contains a webserver (internally called `bauserver`) that serves `https://baulab.us/`.  In a pinch (e.g., in case of problems with the khoury login), you can log into the cluster directly over https using `https://shell.baulab.us/`.
+
+### Passwordless SSH
+
+**Create an ssh key on your local machine**
+
+On your local machine heck if you already have an existing ssh key at the path `~/.ssh/id_rsa.pub`. If it exists, great. If it doesn't exist, create one by running the following command:
+
+```bash
+ssh-keygen -t rsa
+```
+
+**Copy your ssh key to the login node, and to a Bau Lab node**
+
+From your local machine, run the following two commands:
+
+```bash
+# copy ssh key to login node
+ssh-copy-id -i ~/.ssh/id_rsa.pub {your_khoury_username}@login.khoury.northeastern.edu
+
+# copy ssh key to a Bau Lab node
+ssh-copy-id -i ~/.ssh/id_rsa.pub -o ProxyJump=login.khoury.northeastern.edu {your_bau_lab_username}@10.200.206.66
+```
 
 ## baukit.org
 
