@@ -75,8 +75,8 @@ From your local machine, run the following two commands:
 # copy ssh key to login node
 ssh-copy-id -i ~/.ssh/id_rsa.pub {your_khoury_username}@login.khoury.northeastern.edu
 
-# copy ssh key to a Bau Lab node
-ssh-copy-id -i ~/.ssh/id_rsa.pub -o ProxyJump=login.khoury.northeastern.edu {your_bau_lab_username}@10.200.206.66
+# copy ssh key to a Bau Lab node (note hokkaido can be replaced with any Bau Lab node name)
+ssh-copy-id -i ~/.ssh/id_rsa.pub -o ProxyJump=login.khoury.northeastern.edu {your_bau_lab_username}@hokkaido
 ```
 
 ## baukit.org
