@@ -32,28 +32,28 @@ Note that each workstation is primarily used by one of the students, who may ask
 
  * nagoya.research.khoury.northeastern.edu (8 X A100s) - Shared
  * hakone.research.khoury.northeastern.edu (8 X A100s) - Shared    
+ * karakuri (dual gpu) - Shared
+ * saitama (dual gpu) - Shared
+ * sendai - Shared
+ * kameoka - Shared
+ * hokkaido - Shared
+ * kyoto - Masters students / Shared
+ * fukuyama - NDIF team
+ * hamada - NDIF team
  * karasuno - Koyena
  * hawaii - Nikhil
  * tokyo - Eric
  * umibozu - Arnab
- * kyoto - Masters students / Shared
- * karakuri (dual gpu) - Shared
- * saitama (dual gpu) - Shared
- * hokkaido - Aaron
  * ei - David A
  * andromeda - Alex
  * kobe - Rohit
  * macondo - Sheridan
- * naoshima - demo machine for Hendrik Strobelt
- * bippu - Imke's visiting machine (hosting PatchExplorer)
  * kumamoto - Adam
  * osaka - Michael
- * fukuyama - ndif team
- * hamada - ndif team
- * sendai - shared
  * cancun - Can
- * kameoka - shared
-
+ * kawasaki - Andy
+ * naoshima - demo machine for Hendrik Strobelt
+ * bippu - Imke's visiting machine (hosting PatchExplorer)
 
 This cluster also contains a webserver (internally called `bauserver`) that serves `https://baulab.us/`.  In a pinch (e.g., in case of problems with the khoury login), you can log into the cluster directly over https using `https://shell.baulab.us/`.
 
