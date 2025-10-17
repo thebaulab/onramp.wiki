@@ -32,12 +32,12 @@ Note that each workstation is primarily used by one of the students, who may ask
 
  * nagoya.research.khoury.northeastern.edu (8 X A100s) - Shared
  * hakone.research.khoury.northeastern.edu (8 X A100s) - Shared    
- * karakuri (dual gpu) - Shared
+ * karakuri - Shared
  * saitama (dual gpu) - Shared
  * sendai - Shared
  * kameoka - Shared
  * hokkaido - Shared
- * kyoto - Masters students / Shared
+ * kyoto (dual gpu) - Masters students / Shared
  * fukuyama - NDIF team
  * hamada - NDIF team
  * karasuno - Koyena
