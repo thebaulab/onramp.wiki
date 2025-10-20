@@ -130,7 +130,7 @@ Once your account is added you should be able to `ssh <username>@login.explorer.
 ```
 Host explorer
     User [username]
-    HostName login.explorer.neu.edu
+    HostName login.explorer.northeastern.edu
 ```
 
 Explorer is run as a supercomputer (HPC = high performance computing) cluster, which means that you need to use SLURM to queue up batch jobs, or to reserve machines to run interactively.
