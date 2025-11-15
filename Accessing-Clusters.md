@@ -38,7 +38,7 @@ Note that each workstation is primarily used by one of the students, who may ask
  * kameoka - Shared
  * hokkaido - Shared
  * karakuri - Shared
- * fukuyama - NDIF team
+ * fukuyama - NDIF team (Adam)
  * hamada - NDIF team
  * karasuno - Koyena
  * hawaii - Nikhil
