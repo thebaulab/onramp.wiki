@@ -65,7 +65,7 @@ The `ProxyJump` directive tells SSH: "First connect to login.khoury, then from t
         ▼                    ▼
 ┌─────────────────────────────────────────────────────────┐
 │              GPU Workstations (~25 machines)            │
-│  tokyo, osaka, karakuri, nagoya, hakone, etc.          │
+│  tokyo, osaka, karakuri, nagoya, hakone, etc.           │
 └─────────────────────────────────────────────────────────┘
 ```
 
