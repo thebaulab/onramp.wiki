@@ -32,7 +32,7 @@ This page documents the network infrastructure for the baulab.us cluster at Khou
         ▼                    ▼
 ┌─────────────────────────────────────────────────────────┐
 │              GPU Workstations (~25 machines)            │
-│  tokyo, osaka, karakuri, nagoya, hakone, etc.          │
+│  tokyo, osaka, karakuri, nagoya, hakone, etc.           │
 └─────────────────────────────────────────────────────────┘
 ```
 
