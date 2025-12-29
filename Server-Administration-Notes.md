@@ -113,10 +113,13 @@ There are some useful scripts that are not run by `main.yml`.  For example, if y
 
 David maintains a copy of the ansible scripts (including config files) for the cluster at `https://github.com/thebaulab/khoury-ansible-scripts`.
 
-## Topics Needed
+## Related Documentation
 
-    
-- NFS setup, both client and server
-    - How autofs is set up on the clients
-    - The synology NFS servers and how to administer them remotely.
+These pages provide detailed documentation for specific administration tasks:
+
+- [[LDAP-Server-Administration]] - Detailed LDAP server management, phpLDAPadmin, backup/restore
+- [[Network-Architecture]] - Network diagram, IP addresses, host inventory
+- [[NFS-Storage-Administration]] - NAS administration, autofs configuration, storage best practices
+- [[Ansible-Playbook-Reference]] - Complete playbook reference for /srv/ansible and /srv/ansible24
+- [[Server-Migration-Guide]] - Procedures for migrating to new hardware or Ubuntu versions
 

@@ -14,3 +14,14 @@ Tips for [[Reconnecting]] to your work after interrupting the network.
 
 How to put data on [[Websites under u and p directories]].
 
+== Server Administration ==
+
+For administrators managing the cluster:
+
+* [[Server Administration Notes]] - Overview for server administrators
+* [[LDAP Server Administration]] - User account management
+* [[Network Architecture]] - Network diagram and host inventory
+* [[NFS Storage Administration]] - Storage management
+* [[Ansible Playbook Reference]] - Configuration management
+* [[Server Migration Guide]] - Hardware migration procedures
+
