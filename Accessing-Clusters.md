@@ -11,7 +11,7 @@ To access these machines from outside Khoury, you will need to first ssh through
 You can use the following in your `.ssh/config` (e.g., on your laptop) to set it up
 
 ```
-Host karasuno karakuri hawaii tokyo umibozu kyoto karakuri saitama bippu osaka hamada kumamoto fukuyama sendai andromeda hokkaido cancun kameoka kawasaki
+Host karasuno karakuri hawaii tokyo umibozu kyoto karakuri saitama bippu osaka hamada kumamoto fukuyama sendai andromeda hokkaido cancun kameoka kawasaki tottori
     ProxyJump login.khoury.northeastern.edu
     User [your username at baulab]
 
@@ -29,31 +29,34 @@ Host login.khoury.northeastern.edu
 ```
 
 Note that each workstation is primarily used by one of the students, who may ask you to keep it clear in case they are actively using it. However if the machines are idle, feel free to use them.
-
- * nagoya.research.khoury.northeastern.edu (8 X A100s) - Shared
- * hakone.research.khoury.northeastern.edu (8 X A100s) - Shared    
- * saitama (dual gpu) - Shared
- * kyoto (dual gpu) - Masters students / Shared
- * sendai - Shared
+---
+ * nagoya.research.khoury.northeastern.edu (8x A100s) - Shared
+ * hakone.research.khoury.northeastern.edu (8x A100s) - Shared    
+ * saitama (2x A6000s) - Shared
+ * kyoto (2x A6000s) - / Shared
  * kameoka - Shared
  * hokkaido - Shared
- * karakuri - Shared
- * fukuyama - NDIF team (Adam)
- * hamada - NDIF team
+ * fukuyama - Shared
+ * hamada - Shared
+ * cancun - Shared
+ * tottori - Shared / Kerem
+---
+ * karakuri - David Bau
  * karasuno - Koyena
  * hawaii - Nikhil
  * tokyo - Eric
  * umibozu - Arnab
  * ei - David A
- * andromeda - Alex
+ * andromeda - Grace
  * kobe - Rohit
  * macondo - Sheridan
+ * kawasaki - Andy
+ * sendai - Sheng-Yu
+ * naoshima - demo machine for Hendrik Strobelt
+ * bippu - Jaden
  * kumamoto - Adam
  * osaka - Michael
- * cancun - Can
- * kawasaki - Andy
- * naoshima - demo machine for Hendrik Strobelt
- * bippu - Imke's visiting machine (hosting PatchExplorer)
+---
 
 This cluster also contains a webserver (internally called `bauserver`) that serves `https://baulab.us/`.  In a pinch (e.g., in case of problems with the khoury login), you can log into the cluster directly over https using `https://shell.baulab.us/`.
 
@@ -122,6 +125,8 @@ The machines on `baukit.org` are ordinary Linux multiuser servers, which means t
 If you need some library on the machine, ask David to install it or ask for `sudo` membership.
 
 ## Northeastern HPC cluster
+
+> We have higher priority access to a dedicated partition `agi` (2 nodes, each with 8x A6000 Blackwall GPUs). Ask David for access. Same instructions as below, but use `--partition=agi`.
 
 As a student at Northeastern you can have free access to the [Northeastern Explorer cluster](https://rc.northeastern.edu/2025/04/30/all-about-explorer-and-the-new-h200-gpus/). You must ask David, or he can designate a delegate, to add you as a user directly to "baulab" on the cluster. Explorer is the [successor to Discovery](https://rc-docs.northeastern.edu/en/explorer-main/best-practices/transition.html).
 
