@@ -14,6 +14,8 @@ Tips for [[Reconnecting]] to your work after interrupting the network.
 
 How to put data on [[Websites under u and p directories]].
 
+How to get reimbursed for [[Reimbursing AI Subscriptions|AI subscriptions]] like ChatGPT/Codex.
+
 == Server Administration ==
 
 For administrators managing the cluster:
