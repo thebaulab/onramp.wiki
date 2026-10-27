@@ -32,7 +32,6 @@ Note that each workstation is primarily used by one of the students, who may ask
 ---
  * nagoya.research.khoury.northeastern.edu (8x A100s) - Shared
  * hakone.research.khoury.northeastern.edu (8x A100s) - Shared    
- * saitama (2x A6000s) - Shared
  * kyoto (2x A6000s) - / Shared
  * kameoka - Shared
  * hokkaido - Shared
@@ -56,6 +55,7 @@ Note that each workstation is primarily used by one of the students, who may ask
  * bippu - Jaden
  * kumamoto - Adam
  * osaka - Michael
+ * saitama - Kevin
 ---
 
 This cluster also contains a webserver (internally called `bauserver`) that serves `https://baulab.us/`.  In a pinch (e.g., in case of problems with the khoury login), you can log into the cluster directly over https using `https://shell.baulab.us/`.
