@@ -38,6 +38,7 @@ Note that each workstation is primarily used by one of the students, who may ask
  * fukuyama - Shared
  * hamada - Shared
  * cancun - Shared
+ * osaka - Shared / mripa
  * tottori - Shared / Kerem
 ---
  * karakuri - David Bau
@@ -54,7 +55,7 @@ Note that each workstation is primarily used by one of the students, who may ask
  * naoshima - demo machine for Hendrik Strobelt
  * bippu - Jaden
  * kumamoto - Adam
- * osaka - Michael
+ * fukuyama - Michael
  * saitama - Kevin
 ---
 
