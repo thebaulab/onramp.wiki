@@ -35,7 +35,6 @@ Note that each workstation is primarily used by one of the students, who may ask
  * kyoto (2x A6000s) - / Shared
  * kameoka - Shared
  * hokkaido - Shared
- * fukuyama - Shared
  * hamada - Shared
  * cancun - Shared
  * osaka - Shared / mripa
