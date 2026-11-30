@@ -36,9 +36,8 @@ Note that each workstation is primarily used by one of the students, who may ask
  * kameoka - Shared
  * hokkaido - Shared
  * hamada - Shared
- * cancun - Shared
  * osaka - Shared / mripa
- * tottori - Shared / Kerem
+ * kawasaki - Shared / Andy
 ---
  * karakuri - David Bau
  * karasuno - Koyena
@@ -49,13 +48,14 @@ Note that each workstation is primarily used by one of the students, who may ask
  * andromeda - Grace
  * kobe - Rohit
  * macondo - Sheridan
- * kawasaki - Andy
  * sendai - Sheng-Yu
  * naoshima - demo machine for Hendrik Strobelt
  * bippu - Jaden
  * kumamoto - Adam
  * fukuyama - Michael
  * saitama - Kevin
+ * cancun - benno
+ * tottori - kerem 
 ---
 
 This cluster also contains a webserver (internally called `bauserver`) that serves `https://baulab.us/`.  In a pinch (e.g., in case of problems with the khoury login), you can log into the cluster directly over https using `https://shell.baulab.us/`.
